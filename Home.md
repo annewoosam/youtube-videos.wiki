@@ -1,4 +1,4 @@
-Welcome to the youtube-video-graphy wiki!
+Welcome to the youtube-videos wiki!
 
 A channel for a youtube web-app.
 
